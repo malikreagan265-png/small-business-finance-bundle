@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Small Business Financial Intelligence Bundle — Complete Financial Toolkit</title>
+<meta name="description" content="All four financial tools in one: Cash Flow Forecast Engine, Job & Client Profitability Analyser, Monthly Business Report Builder, and Financial Data OS. $197 one-time." />
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,400;1,9..144,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#16120E;
+  --ink2:#2E2A24;
+  --ink3:#5E5A52;
+  --ink4:#9E9A92;
+  --bg:#FDFCFA;
+  --bg2:#F5F3EE;
+  --bg3:#EDEAE3;
+  --rule:#DDD9D0;
+  --rule2:#E8E5DE;
+  --forest:#0A5C44;
+  --forest2:#0D7055;
+  --forest-dim:#0A5C4414;
+  --forest-soft:#0A5C4428;
+  --gold:#B07820;
+  --gold-dim:#B0782014;
+  --gold-soft:#B0782028;
+  --red:#B83030;
+  --red-dim:#B8303014;
+  --white:#FFFFFF;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:'Inter',sans-serif;
+  font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  background:var(--ink);
+  border-bottom:2px solid var(--forest);
+  padding:0 48px;height:56px;
+  display:flex;justify-content:space-between;align-items:center;
+  position:sticky;top:0;z-index:100;
+}
+.nav-logo{
+  font-family:'Fraunces',serif;font-size:15px;font-weight:600;
+  color:var(--white);text-decoration:none;letter-spacing:-0.3px;
+}
+.nav-logo span{color:#5ECFAD;font-style:italic}
+.nav-cta{
+  background:var(--forest);color:var(--white);
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  padding:9px 20px;text-decoration:none;
+  font-weight:500;transition:all 0.15s;
+}
+.nav-cta:hover{background:var(--forest2);transform:translateY(-1px)}
+
+/* HERO */
+.hero{
+  background:var(--ink);padding:88px 0 72px;
+  border-bottom:3px solid var(--forest);
+  position:relative;overflow:hidden;text-align:center;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 50% 60% at 50% 0%,rgba(10,92,68,0.12) 0%,transparent 60%),
+    radial-gradient(ellipse 30% 40% at 10% 80%,rgba(176,120,32,0.06) 0%,transparent 50%);
+}
+.hero-inner{position:relative;max-width:860px;margin:0 auto;padding:0 36px}
+.hero-tag{
+  font-family:'JetBrains Mono',monospace;
+  font-size:9px;letter-spacing:5px;text-transform:uppercase;
+  color:var(--ink4);margin-bottom:20px;
+  display:inline-flex;align-items:center;gap:14px;
+}
+.hero-tag::before,.hero-tag::after{content:'';display:block;width:28px;height:1px;background:var(--forest);opacity:0.5}
+.hero-h1{
+  font-family:'Fraunces',serif;
+  font-size:clamp(40px,6vw,80px);
+  font-weight:900;line-height:0.95;
+  letter-spacing:-1.5px;color:var(--white);
+  margin-bottom:20px;
+}
+.hero-h1 em{font-style:italic;font-weight:300;color:#5ECFAD;display:block;margin-top:8px}
+.hero-sub{
+  font-size:16px;color:var(--ink4);
+  max-width:520px;margin:0 auto 36px;
+  line-height:1.8;font-weight:300;
+}
+.price-display{
+  display:inline-flex;align-items:baseline;gap:16px;
+  margin-bottom:32px;
+}
+.was{font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--ink4);text-decoration:line-through}
+.now{font-family:'Fraunces',serif;font-size:72px;font-weight:900;color:#5ECFAD;line-height:1;letter-spacing:-2px}
+.save-tag{
+  font-family:'JetBrains Mono',monospace;font-size:10px;
+  color:var(--gold);background:var(--gold-dim);
+  border:1px solid var(--gold-soft);padding:4px 12px;
+}
+.cta-group{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:44px}
+.btn-hero{
+  background:var(--forest);color:var(--white);
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  padding:16px 44px;text-decoration:none;
+  font-weight:500;transition:all 0.2s;display:inline-block;
+}
+.btn-hero:hover{background:var(--forest2);transform:translateY(-2px);box-shadow:0 10px 40px rgba(10,92,68,0.4)}
+.btn-ghost-h{
+  color:var(--ink4);font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:2px;text-decoration:none;
+  border-bottom:1px solid rgba(160,176,192,0.3);padding-bottom:2px;
+  text-transform:uppercase;transition:all 0.15s;align-self:center;
+}
+.btn-ghost-h:hover{color:var(--white)}
+.tool-pills{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.t-pill{
+  font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;
+  text-transform:uppercase;padding:6px 14px;
+  border:1px solid rgba(94,207,173,0.2);color:var(--ink4);
+}
+
+/* SECTIONS */
+.section{padding:88px 0;border-top:1px solid var(--rule)}
+.section-inner{max-width:920px;margin:0 auto;padding:0 48px}
+.eyebrow{
+  font-family:'JetBrains Mono',monospace;
+  font-size:9px;letter-spacing:5px;text-transform:uppercase;
+  color:var(--forest);margin-bottom:16px;
+}
+.section-title{
+  font-family:'Fraunces',serif;
+  font-size:clamp(32px,4.5vw,52px);font-weight:900;
+  line-height:1.0;letter-spacing:-0.5px;margin-bottom:14px;
+}
+.section-title em{font-style:italic;font-weight:300;color:var(--forest)}
+.section-sub{
+  font-size:15px;color:var(--ink3);max-width:540px;
+  line-height:1.8;font-weight:300;margin-bottom:52px;
+}
+
+/* PRODUCT STACK */
+.product-stack{display:flex;flex-direction:column;gap:2px}
+.prod-row{
+  display:grid;grid-template-columns:5px 1fr;
+  background:var(--white);border:1px solid var(--rule);overflow:hidden;
+}
+.prod-accent{background:var(--p-col)}
+.prod-body{
+  display:grid;grid-template-columns:1fr auto;
+  gap:20px;padding:26px 30px;align-items:start;
+}
+@media(max-width:600px){.prod-body{grid-template-columns:1fr}}
+.prod-tag{
+  font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--p-col);margin-bottom:8px;
+}
+.prod-name{
+  font-family:'Fraunces',serif;font-size:20px;font-weight:700;
+  color:var(--ink);margin-bottom:6px;letter-spacing:-0.3px;
+}
+.prod-desc{font-size:13px;color:var(--ink3);line-height:1.7;margin-bottom:12px;font-weight:300}
+.prod-chips{display:flex;gap:8px;flex-wrap:wrap}
+.prod-chip{
+  font-family:'JetBrains Mono',monospace;font-size:9px;
+  padding:3px 10px;border:1px solid var(--rule);
+  color:var(--ink3);text-transform:uppercase;letter-spacing:1px;
+}
+.prod-price-col{text-align:right;flex-shrink:0;padding-top:4px}
+.prod-price-num{
+  font-family:'Fraunces',serif;
+  font-size:28px;font-weight:900;color:var(--ink);line-height:1;
+}
+.prod-price-note{
+  font-family:'JetBrains Mono',monospace;font-size:8px;
+  letter-spacing:2px;text-transform:uppercase;color:var(--ink4);margin-top:4px;
+}
+
+.total-bar{
+  background:var(--forest-dim);border:1px solid rgba(10,92,68,0.15);
+  padding:20px 30px;display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:12px;margin-top:2px;
+}
+.total-l{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--forest)}
+.total-r{display:flex;align-items:baseline;gap:14px}
+.total-was{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--ink4);text-decoration:line-through}
+.total-now{font-family:'Fraunces',serif;font-size:38px;font-weight:900;color:var(--forest);letter-spacing:-0.5px}
+.total-note{font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--forest);opacity:0.7}
+
+/* COMPARE */
+.compare-two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+@media(max-width:640px){.compare-two{grid-template-columns:1fr}}
+.cmp-card{border:1px solid var(--rule);overflow:hidden}
+.cmp-head{padding:18px 22px;border-bottom:1px solid var(--rule)}
+.cmp-label{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px}
+.cmp-title{font-family:'Fraunces',serif;font-size:18px;font-weight:700;line-height:1.2}
+.cmp-body{padding:18px 22px}
+.cmp-row{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:13px;line-height:1.5}
+.cmp-row:last-child{border-bottom:none}
+.ci{flex-shrink:0;padding-top:2px;font-size:12px}
+.without .cmp-head{background:var(--bg2)}.without .cmp-label{color:var(--ink3)}.without .cmp-title{color:var(--ink)}.without .cmp-row{color:var(--ink3)}.without .ci{color:var(--red)}
+.with-b .cmp-head{background:var(--forest-dim)}.with-b .cmp-label{color:var(--forest)}.with-b .cmp-title{color:var(--forest)}.with-b .cmp-row{color:var(--ink)}.with-b .ci{color:var(--forest)}
+
+/* WORKFLOW */
+.workflow{display:flex;flex-direction:column;gap:0;border:1px solid var(--rule);margin-top:48px}
+.wf-row{display:grid;grid-template-columns:56px 1fr;border-bottom:1px solid var(--rule)}
+.wf-row:last-child{border-bottom:none}
+.wf-num{
+  display:flex;align-items:center;justify-content:center;
+  background:var(--ink);color:#5ECFAD;
+  font-family:'Fraunces',serif;font-size:24px;font-style:italic;
+  border-right:1px solid rgba(0,0,0,0.3);flex-shrink:0;
+}
+.wf-body{padding:20px 24px;background:var(--white)}
+.wf-title{font-weight:600;color:var(--ink);font-size:14px;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.wf-product{
+  font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;
+  text-transform:uppercase;padding:2px 8px;
+  background:var(--forest-dim);color:var(--forest);
+  border:1px solid var(--forest-soft);
+}
+.wf-desc{font-size:13px;color:var(--ink3);line-height:1.7;font-weight:300}
+
+/* TESTIMONIALS */
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:48px}
+.test-card{background:var(--white);border:1px solid var(--rule);padding:26px;border-top:3px solid var(--forest)}
+.stars{color:var(--gold);font-size:11px;letter-spacing:3px;margin-bottom:12px}
+.test-card p{font-family:'Fraunces',serif;font-size:14px;font-style:italic;color:var(--ink2);line-height:1.8;margin-bottom:14px}
+.test-attr{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--ink4);text-transform:uppercase}
+
+/* PRICING */
+.pricing-card{
+  max-width:540px;margin:48px auto 0;
+  background:var(--white);border:1px solid var(--rule);
+  border-top:4px solid var(--gold);overflow:hidden;
+}
+.pricing-top{background:var(--ink);padding:40px 44px;text-align:center}
+.p-kicker{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--ink4);margin-bottom:14px}
+.p-price{font-family:'Fraunces',serif;font-size:80px;font-weight:900;color:var(--white);line-height:1;letter-spacing:-2px}
+.p-was{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink4);text-decoration:line-through;margin-bottom:6px}
+.p-save{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);background:var(--gold-dim);border:1px solid var(--gold-soft);padding:4px 12px}
+.pricing-body{padding:36px 44px}
+.feature-list{list-style:none;margin-bottom:28px}
+.feature-list li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:13px;color:var(--ink2);line-height:1.5}
+.feature-list li:last-child{border-bottom:none}
+.check{color:var(--forest);flex-shrink:0;padding-top:2px}
+.btn-purchase{
+  display:block;width:100%;
+  background:var(--forest);color:var(--white);
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  padding:18px;text-align:center;text-decoration:none;
+  font-weight:500;transition:all 0.15s;border:none;cursor:pointer;
+}
+.btn-purchase:hover{background:var(--forest2);transform:translateY(-1px)}
+.guarantee{text-align:center;margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1px;color:var(--ink4);text-transform:uppercase}
+.legal-note{margin-top:14px;padding:12px 16px;background:var(--bg2);border:1px solid var(--rule);font-size:11px;color:var(--ink4);line-height:1.6}
+
+/* FAQ */
+.faq-list{margin-top:48px;border:1px solid var(--rule);background:var(--white)}
+.faq-item{border-bottom:1px solid var(--rule)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:20px 26px;cursor:pointer;font-family:'Fraunces',serif;font-size:17px;font-weight:700;color:var(--ink);line-height:1.3;background:none;border:none;width:100%;text-align:left;transition:background 0.15s}
+.faq-q:hover{background:var(--bg2)}
+.faq-toggle{color:var(--forest);font-size:20px;font-weight:300;line-height:1;flex-shrink:0;font-family:sans-serif}
+.faq-a{display:none;padding:0 26px 20px;font-size:13px;color:var(--ink3);line-height:1.8;font-weight:300}
+
+/* CTA */
+.cta-section{background:var(--ink);padding:100px 0;border-top:3px solid var(--forest);text-align:center}
+.cta-section h2{font-family:'Fraunces',serif;font-size:clamp(32px,5vw,62px);font-weight:900;color:var(--white);line-height:1.0;margin-bottom:16px;letter-spacing:-0.5px}
+.cta-section h2 em{font-style:italic;font-weight:300;color:#5ECFAD}
+.cta-section p{font-size:15px;color:var(--ink4);margin-bottom:36px;max-width:440px;margin-left:auto;margin-right:auto;line-height:1.8;font-weight:300}
+.cta-note{margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink4);letter-spacing:2px;text-transform:uppercase}
+
+/* FOOTER */
+footer{padding:28px 48px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--bg2)}
+.footer-logo{font-family:'Fraunces',serif;font-size:14px;font-weight:700;color:var(--ink3)}
+.footer-links{display:flex;gap:20px}
+.footer-links a{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink4);text-decoration:none;letter-spacing:1px;text-transform:uppercase}
+.footer-links a:hover{color:var(--ink)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.hero-inner>*{animation:fadeUp 0.5s ease both;opacity:0}
+.hero-tag{animation-delay:0.05s}
+.hero-h1{animation-delay:0.1s}
+.hero-sub{animation-delay:0.18s}
+.price-display{animation-delay:0.24s}
+.cta-group{animation-delay:0.3s}
+.tool-pills{animation-delay:0.36s}
+
+@media(max-width:640px){
+  .hero-inner,.section-inner{padding:0 24px}
+  .section{padding:60px 0}
+  nav,footer{padding:14px 24px}
+  .pricing-top,.pricing-body{padding:28px 24px}
+  .cta-section{padding:72px 24px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Small Business <span>Finance Bundle</span></a>
+  <a href="https://malikreagan.gumroad.com/l/small-business-finance-bundle" class="nav-cta">Get the Bundle — $197</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">Complete Financial Intelligence Suite</div>
+    <h1 class="hero-h1">
+      Four tools. Every financial
+      <em>problem solved.</em>
+    </h1>
+    <p class="hero-sub">
+      Cash flow visibility. Real margin analysis. Professional monthly reports. Unified data management. Everything your small business needs to run on numbers, not instinct.
+    </p>
+    <div class="price-display">
+      <div class="was">$250</div>
+      <div class="now">$197</div>
+      <span class="save-tag">Save $53</span>
+    </div>
+    <div class="cta-group">
+      <a href="https://malikreagan.gumroad.com/l/small-business-finance-bundle" class="btn-hero">Get the Complete Bundle — $197</a>
+      <a href="#products" class="btn-ghost-h">See all four tools ↓</a>
+    </div>
+    <div class="tool-pills">
+      <div class="t-pill">Cash Flow Engine</div>
+      <div class="t-pill">Profitability Analyser</div>
+      <div class="t-pill">Report Builder</div>
+      <div class="t-pill">Financial Data OS</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+<div class="section-inner">
+  <p class="eyebrow">What's included</p>
+  <h2 class="section-title">Four tools.<br/><em>The complete financial picture.</em></h2>
+  <p class="section-sub">Each tool covers a different dimension of your business finances — together they give you complete visibility from daily cash to long-term profitability.</p>
+
+  <div class="product-stack">
+
+    <div class="prod-row" style="--p-col:var(--forest)">
+      <div class="prod-accent"></div>
+      <div class="prod-body">
+        <div>
+          <div class="prod-tag">Cash Visibility</div>
+          <div class="prod-name">Cash Flow Forecast Engine</div>
+          <div class="prod-desc">13-week rolling cash flow forecast with a live waterfall chart — bars turn red the moment a week goes negative. Four scenario models: late payment, new contract, unexpected cost, revenue drop. Automatic alerts with specific actions. Stop being blindsided by cash shortfalls.</div>
+          <div class="prod-chips">
+            <span class="prod-chip">13-week forecast</span>
+            <span class="prod-chip">Live waterfall chart</span>
+            <span class="prod-chip">Scenario modelling</span>
+            <span class="prod-chip">Alerts & actions</span>
+          </div>
+        </div>
+        <div class="prod-price-col">
+          <div class="prod-price-num">$67</div>
+          <div class="prod-price-note">Included</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-row" style="--p-col:var(--gold)">
+      <div class="prod-accent"></div>
+      <div class="prod-body">
+        <div>
+          <div class="prod-tag">Margin Intelligence</div>
+          <div class="prod-name">Job & Client Profitability Analyser</div>
+          <div class="prod-desc">Find out which jobs and clients actually make you money — after all costs including your time, direct costs, and overhead allocation. Live margin health bar per job and client. Client dashboard ranked by margin. Pricing health checker that shows your required day rate vs what you're charging.</div>
+          <div class="prod-chips">
+            <span class="prod-chip">Margin health bar</span>
+            <span class="prod-chip">Client ranking</span>
+            <span class="prod-chip">Effective rate</span>
+            <span class="prod-chip">Pricing health</span>
+          </div>
+        </div>
+        <div class="prod-price-col">
+          <div class="prod-price-num">$97</div>
+          <div class="prod-price-note">Included</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-row" style="--p-col:#0D7A6B">
+      <div class="prod-accent"></div>
+      <div class="prod-body">
+        <div>
+          <div class="prod-tag">Reporting</div>
+          <div class="prod-name">Monthly Business Report Builder</div>
+          <div class="prod-desc">Enter your monthly metrics and get a professionally written AI report in under 60 seconds — specific to your numbers, not a template. Executive summary, performance analysis, outlook, and actions list. KPI tracker builds a rolling month-on-month history. Copy or export to PDF.</div>
+          <div class="prod-chips">
+            <span class="prod-chip">AI-generated report</span>
+            <span class="prod-chip">KPI tracker</span>
+            <span class="prod-chip">Variance analysis</span>
+            <span class="prod-chip">PDF export</span>
+          </div>
+        </div>
+        <div class="prod-price-col">
+          <div class="prod-price-num">$47</div>
+          <div class="prod-price-note">Included</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-row" style="--p-col:#0A5C44">
+      <div class="prod-accent"></div>
+      <div class="prod-body">
+        <div>
+          <div class="prod-tag">Data Management</div>
+          <div class="prod-name">Financial Data OS</div>
+          <div class="prod-desc">Unified dashboard for all your data sources. CSV import and cleaning (drag-and-drop, six one-click cleaning operations). Bank reconciliation workflow with reconciled/unreconciled confirmation. Master tracker with sparklines and category breakdown. Updated monthly with new import templates and cleaning presets.</div>
+          <div class="prod-chips">
+            <span class="prod-chip">CSV import</span>
+            <span class="prod-chip">6 clean operations</span>
+            <span class="prod-chip">Bank reconciliation</span>
+            <span class="prod-chip">Master tracker</span>
+          </div>
+        </div>
+        <div class="prod-price-col">
+          <div class="prod-price-num">$39<span style="font-size:16px;font-weight:400">/mo</span></div>
+          <div class="prod-price-note">Included</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="total-bar">
+      <div class="total-l">Bundle Total</div>
+      <div>
+        <div class="total-note">Save $53 vs buying separately</div>
+        <div class="total-r">
+          <div class="total-was">$250</div>
+          <div class="total-now">$197</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="section">
+<div class="section-inner">
+  <p class="eyebrow">How it fits together</p>
+  <h2 class="section-title">One system.<br/><em>Every dimension covered.</em></h2>
+  <p class="section-sub">The four tools are designed to work together — each answers a different question about your business finances.</p>
+  <div class="workflow">
+    <div class="wf-row">
+      <div class="wf-num">1</div>
+      <div class="wf-body">
+        <div class="wf-title">Import and consolidate your data <span class="wf-product">Financial Data OS</span></div>
+        <div class="wf-desc">Start by importing your bank CSV, invoicing export, and payroll file into the unified dashboard. Clean the data with one-click operations. Everything in one place before you do any analysis.</div>
+      </div>
+    </div>
+    <div class="wf-row">
+      <div class="wf-num">2</div>
+      <div class="wf-body">
+        <div class="wf-title">Check your cash position <span class="wf-product">Cash Flow Forecast Engine</span></div>
+        <div class="wf-desc">Enter your opening balance and weekly income and expenses. See the 13-week waterfall chart. Run the late payment scenario with your largest outstanding invoice. Know which weeks are at risk before they arrive.</div>
+      </div>
+    </div>
+    <div class="wf-row">
+      <div class="wf-num">3</div>
+      <div class="wf-body">
+        <div class="wf-title">Analyse your margins <span class="wf-product">Profitability Analyser</span></div>
+        <div class="wf-desc">Enter each client and see them ranked by real margin. Check the pricing health checker to see whether your current rates support your income target. Identify which clients to grow and which to restructure.</div>
+      </div>
+    </div>
+    <div class="wf-row" style="border-bottom:none">
+      <div class="wf-num">4</div>
+      <div class="wf-body">
+        <div class="wf-title">Generate your monthly report <span class="wf-product">Report Builder</span></div>
+        <div class="wf-desc">Enter the month's key metrics and click Generate. In 60 seconds you have a complete, professional report ready to send to your accountant, investors, or business partner. Save the data to build your KPI history.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="section">
+<div class="section-inner">
+  <p class="eyebrow">The difference</p>
+  <h2 class="section-title">Before and after<br/><em>the complete suite.</em></h2>
+  <div class="compare-two">
+    <div class="cmp-card without">
+      <div class="cmp-head">
+        <div class="cmp-label" style="color:var(--ink3)">Without the bundle</div>
+        <div class="cmp-title">Running on guesswork.</div>
+      </div>
+      <div class="cmp-body">
+        <div class="cmp-row"><span class="ci">✗</span>No visibility — cash shortfalls arrive without warning</div>
+        <div class="cmp-row"><span class="ci">✗</span>Don't know which clients are actually profitable</div>
+        <div class="cmp-row"><span class="ci">✗</span>Monthly reporting takes half a day</div>
+        <div class="cmp-row"><span class="ci">✗</span>Data in 4 disconnected spreadsheets that never agree</div>
+        <div class="cmp-row"><span class="ci">✗</span>Bank reconciliation either doesn't happen or takes hours</div>
+        <div class="cmp-row"><span class="ci">✗</span>No month-on-month trend data — each month starts from scratch</div>
+      </div>
+    </div>
+    <div class="cmp-card with-b">
+      <div class="cmp-head">
+        <div class="cmp-label" style="color:var(--forest)">With the complete bundle</div>
+        <div class="cmp-title">Running on data.</div>
+      </div>
+      <div class="cmp-body">
+        <div class="cmp-row"><span class="ci">✓</span>13-week cash visibility — danger weeks flagged in advance</div>
+        <div class="cmp-row"><span class="ci">✓</span>Every client ranked by real margin — time to restructure the right ones</div>
+        <div class="cmp-row"><span class="ci">✓</span>Professional monthly report generated in 20 minutes</div>
+        <div class="cmp-row"><span class="ci">✓</span>All data sources in one unified dashboard</div>
+        <div class="cmp-row"><span class="ci">✓</span>Bank reconciliation done in 10 minutes — reconciled or difference shown</div>
+        <div class="cmp-row"><span class="ci">✓</span>Rolling KPI history building month by month</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+<div class="section-inner">
+  <p class="eyebrow">What people say</p>
+  <h2 class="section-title">Real businesses.<br/><em>Real results.</em></h2>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"I bought the bundle on a Friday evening and had all four tools set up by Sunday. By the end of the month I had my first properly reconciled accounts, my first proper cash forecast, and my first proper client margin analysis. Three things I'd been meaning to do for two years."</p>
+      <p class="test-attr">Freelance Consultant · Solo</p>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"The profitability analyser and the report builder together are the combination I didn't know I needed. I now know what my margins are per client, and I can explain them clearly in my monthly report. My accountant is noticeably more positive about our meetings."</p>
+      <p class="test-attr">Agency Owner · 6-person team</p>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"The cash flow tool paid for the entire bundle in the first month. I modelled a late payment scenario and saw we'd go below our safety threshold in week 6. I chased the invoice early, it came in week 4, and we were fine. Without the forecast I wouldn't have known to chase."</p>
+      <p class="test-attr">Founder · Small business</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+<div class="section-inner">
+  <p class="eyebrow" style="text-align:center">Bundle Pricing</p>
+  <h2 class="section-title" style="text-align:center">Complete financial intelligence.<br/><em>One price.</em></h2>
+  <div class="pricing-card">
+    <div class="pricing-top">
+      <div class="p-kicker">Small Business Financial Intelligence Bundle</div>
+      <div class="p-price">$197</div>
+      <div class="p-was">$250 if bought separately</div>
+      <div class="p-save">You save $53</div>
+    </div>
+    <div class="pricing-body">
+      <ul class="feature-list">
+        <li><span class="check">✦</span>Cash Flow Forecast Engine — 13-week forecast, waterfall chart, scenario modelling, alerts</li>
+        <li><span class="check">✦</span>Job & Client Profitability Analyser — margin health bar, client ranking, pricing health checker</li>
+        <li><span class="check">✦</span>Monthly Business Report Builder — AI report generator, KPI tracker, PDF export</li>
+        <li><span class="check">✦</span>Financial Data OS — unified dashboard, CSV import & cleaning, bank reconciliation, master tracker</li>
+        <li><span class="check">✦</span>Monthly updates to the Financial Data OS — new templates and workflows</li>
+        <li><span class="check">✦</span>All tools work in any browser — no install, no login</li>
+        <li><span class="check">✦</span>Lifetime access to all four tools</li>
+        <li><span class="check">✦</span>Free updates as new features are added</li>
+      </ul>
+      <a href="https://malikreagan.gumroad.com/l/small-business-finance-bundle" class="btn-purchase">
+        Get the Complete Financial Intelligence Bundle — $197
+      </a>
+      <p class="guarantee">7-day money-back guarantee · Instant download</p>
+      <div class="legal-note">Already own one of the tools? Email us with your original receipt and we'll discount the bundle by what you already paid.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+<div class="section-inner">
+  <p class="eyebrow">FAQ</p>
+  <h2 class="section-title" style="margin-bottom:0">Questions.</h2>
+  <div class="faq-list" id="faqList"></div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="hero-inner">
+    <h2>Complete financial intelligence.<br/><em>One purchase.</em></h2>
+    <p>Four tools. Every dimension of your business finances. The only financial toolkit a small business needs.</p>
+    <a href="https://malikreagan.gumroad.com/l/small-business-finance-bundle" class="btn-hero" style="display:inline-block">Get the Complete Bundle — $197</a>
+    <p class="cta-note" style="margin-top:18px">One-time · 7-day guarantee · Instant download</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Small Business Financial Intelligence Bundle</div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Refund Policy</a>
+    <a href="mailto:hello@malikreagan.com">Contact</a>
+  </div>
+</footer>
+
+<script>
+const FAQS = [
+  { q:"Do I get all four tools immediately after purchase?", a:"Yes. Gumroad delivers all four files instantly after payment. You'll receive access to the Cash Flow Forecast Engine, Job & Client Profitability Analyser, Monthly Business Report Builder, and Financial Data OS." },
+  { q:"What order should I use the tools in?", a:"The recommended order: (1) Financial Data OS — import and consolidate your data sources first; (2) Cash Flow Forecast Engine — check your cash position with the clean data; (3) Job & Client Profitability Analyser — analyse margins across your jobs and clients; (4) Monthly Business Report Builder — generate your monthly report from the data you now have. This full cycle takes around 2-3 hours the first time and under an hour each subsequent month." },
+  { q:"I already bought one of the tools. Can I upgrade?", a:"Yes — email with your original receipt and we'll discount the bundle by what you already paid. No one should pay twice for the same tool." },
+  { q:"Do the tools require any software or subscriptions?", a:"No. All four tools are single HTML files that open in any browser. No install, no login. The AI report generation in the Monthly Business Report Builder requires an internet connection. All other tools work fully offline." },
+  { q:"Is the Financial Data OS really included?", a:"Yes — the Financial Data OS ($39/month if bought separately) is included in this bundle at no additional monthly charge. You get the current version of the tool plus one month of updates. After one month, you can continue with a standalone subscription if you want ongoing updates, or keep using the version included in the bundle indefinitely." },
+  { q:"What's the refund policy?", a:"7-day money-back guarantee. Email within 7 days of purchase for a full refund. No questions asked." }
+];
+
+const faqList = document.getElementById('faqList');
+FAQS.forEach((f,i) => {
+  const div = document.createElement('div');
+  div.className = 'faq-item';
+  div.innerHTML = `<button class="faq-q" onclick="toggleFaq(${i})">${f.q}<span class="faq-toggle" id="ftog${i}">+</span></button><div class="faq-a" id="fans${i}">${f.a}</div>`;
+  faqList.appendChild(div);
+});
+function toggleFaq(i) {
+  const ans = document.getElementById('fans'+i);
+  const tog = document.getElementById('ftog'+i);
+  const open = ans.style.display === 'block';
+  document.querySelectorAll('.faq-a').forEach(a => a.style.display='none');
+  document.querySelectorAll('.faq-toggle').forEach(t => t.textContent='+');
+  if (!open) { ans.style.display='block'; tog.textContent='−'; }
+}
+
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; }
+  });
+}, { threshold:0.06 });
+document.querySelectorAll('.section').forEach(s => {
+  s.style.opacity='0'; s.style.transform='translateY(20px)';
+  s.style.transition='opacity 0.5s ease, transform 0.5s ease';
+  obs.observe(s);
+});
+</script>
+</body>
+</html>
